@@ -64,6 +64,31 @@ recognising that reform itself remains unresolved rather than imminent.
 | World Bank | Development finance, reconstruction and poverty-reduction support |
 | WTO | Administration of multilateral trade rules, negotiation forum, trade-policy monitoring and dispute settlement |
 
+### IMF and World Bank Group: purpose, structure and India's interest
+
+The IMF and World Bank are separate Bretton Woods institutions, not branches of
+one another. The IMF's tools and lending facilities serve monetary and
+balance-of-payments purposes; the World Bank Group's constituent institutions
+have distinct development-finance, private-investment, guarantee and
+investment-dispute roles. **IBRD is part of the World Bank Group, not an IMF
+branch.**
+
+| Institution/window | What it is designed to do | India link / exam distinction |
+|---|---|---|
+| **IMF** | Promote monetary cooperation and stability; conduct economic surveillance; provide temporary balance-of-payments support and allocate SDRs. Its facilities differ by the kind and urgency of financing need. | India seeks a stronger voice through quota and voting-share reform that better reflects the changing weight of emerging economies. IMF support is not the same as long-term project finance; India's 1991 crisis is the key historical conditional-lending example. |
+| **IBRD** | The World Bank Group's International Bank for Reconstruction and Development lends to creditworthy middle-income and eligible sovereign borrowers on near-market terms for development. | India engages with development finance and seeks a more representative shareholding and decision-making system in the World Bank. |
+| **IDA** | The International Development Association provides concessional credits and grants to the poorest eligible countries. | It is a distinct concessional window; do not assume that every World Bank facility or India's development-finance relationship is an IDA operation. |
+| **IFC** | Supports private-sector development through investment and advisory services. | Private investment can complement public development finance; it is not the sovereign-lending arm (that distinction is principally IBRD/IDA). |
+| **MIGA** | Provides political-risk insurance and credit-enhancement guarantees for cross-border investment. | Risk guarantees can help mobilise private capital, but do not themselves guarantee that an investment will occur. |
+| **ICSID** | Provides facilities for conciliation and arbitration of investment disputes between states and foreign investors, under its applicable consent and jurisdiction rules. | It is a dispute-settlement institution, not a development lender or a World Bank loan window. |
+
+⚠️ **India's common reform thread:** seek greater representation in the IMF
+and World Bank while using a range of development-finance partners. This does
+not mean India wants the IMF to finance infrastructure, that IBRD is an IMF
+facility, or that newer banks replace the Bretton Woods institutions. Economy
+topic 21 owns detailed IMF facilities, lending conditions and project-finance
+mechanics.
+
 ## 3. How the UN/global-governance mechanism works
 
 1. **Organ-level functioning:** UNGA deliberates and recommends; UNSC decides
@@ -202,6 +227,32 @@ recognising that reform itself remains unresolved rather than imminent.
   **Significance:** it responds to coordination and equity failures.
   **Limitation:** adoption without a completed annex or ratifications is not an
   operating legal regime.
+
+### Nobel Peace Prize recognition of UN-linked organisations
+
+The 2026 Prelims demand asks which UN agencies received the Nobel Prize on
+multiple occasions. The key repeated-recipient fact is **UNHCR: 1954 and 1981**.
+Other recognitions connect an institution's mandate to a notable contribution;
+they are not proof that all of its work is effective. The IPCC is a UN-linked
+intergovernmental panel, not a UN specialised agency.
+
+| Organisation | Mandate in brief | Nobel Peace Prize recognition |
+|---|---|---|
+| **UNHCR** (UN Refugee Agency) | Protect refugees and support solutions to displacement. | **1954** for helping and protecting refugees; **1981** for promoting refugees' fundamental rights. The only organisation in this table awarded twice. |
+| **UNICEF** | Advance children's rights, survival, development and protection. | **1965** for its work to enhance solidarity between nations and reduce the gap between richer and poorer states. |
+| **ILO** | Develop international labour standards and promote social justice and decent work. | **1969** for creating international legislation establishing norms for working conditions. |
+| **IPCC** | Assess scientific knowledge on human-caused climate change and its impacts and response options. | **2007**, jointly with Al Gore, for building and disseminating knowledge about human-made climate change and laying foundations for measures to counter it. |
+| **WFP** | Provide food assistance and address hunger in emergencies and protracted crises. | **2020** for combating hunger, improving conditions for peace in conflict-affected areas, and opposing the use of hunger as a weapon of war and conflict. |
+
+✅ **Exam route:** match each organisation to both its mandate and the
+achievement recognised. Do not confuse the **Nobel year** with the year a
+laureate physically received the prize: UNHCR's 1954 award was presented in
+1955. Official Nobel Prize sources: [1954](https://www.nobelprize.org/prizes/peace/1954/summary/),
+[1981](https://www.nobelprize.org/prizes/peace/1981/summary/),
+[1965](https://www.nobelprize.org/prizes/peace/1965/summary/),
+[1969](https://www.nobelprize.org/prizes/peace/1969/summary/),
+[2007](https://www.nobelprize.org/prizes/peace/2007/summary/) and
+[2020](https://www.nobelprize.org/prizes/peace/2020/summary/).
 
 ### Financial-institution governance reform
 

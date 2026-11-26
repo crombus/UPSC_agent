@@ -166,6 +166,21 @@ US and the Russia-China axis) is the binding constraint.
   2024, mobilising USD 100 billion for FY2025-28 (Economy owns their
   operational lending mandates).
 
+### India's institutional interests: reform voice and practical use
+
+| Institution | Institutional purpose | India's interest or position | Analytical limit |
+|---|---|---|---|
+| **IMF** | Monetary stability, surveillance and balance-of-payments support. | India's governance demand is quota and voting-share reform so representation better reflects contemporary economic weight. | Quota reform is collectively negotiated; India's reform demand is not itself a change in quota shares. |
+| **World Bank Group** | Development finance through sovereign, concessional and private-sector windows, plus investment-risk and dispute-settlement functions. | Seek a stronger voice in shareholding and governance, while engaging with development finance and knowledge relevant to India's development priorities. | "World Bank" does not name one uniform loan: IBRD, IDA, IFC, MIGA and ICSID have different functions. |
+| **AIIB and NDB** | Complementary infrastructure and sustainable-development finance with greater emerging-economy participation. | Their membership gives India additional channels for finance and institutional voice beyond older Bretton Woods structures. | They supplement rather than replace the IMF or World Bank; more institutional choice does not by itself resolve representation or financing gaps. |
+
+⚠️ **India's strategy is both participatory and reformist:** it uses existing
+institutions while pressing for more representative governance. The practical
+asks differ by body: IMF quota/voting voice; World Bank shareholding/voice and
+development resources; and fit-for-purpose development finance from a wider
+set of banks. This is separate from India's UNSC/UNGA reform agenda, even when
+both are described as multilateral reform.
+
 ## 5. Indian applications and boundary cases
 
 - ✅ **Direct PYQ boundary case (2024 Q19):** an advanced answer on CTC
