@@ -1,8 +1,8 @@
 # Ancient Indian History - One-Sheet Revision
 
 > **Purpose:** Final exam-complete revision across Prelims and GS-I Mains.
-> **Source base:** 27 repository Core owners, the Master Chronology, revision chart, answer-worthiness audit, and 2024-2026 PYQ routing ledgers.
-> **Status:** Consolidated revision aid - disputed and source-conflicted details remain labelled as `⚠️`.
+> **Source base:** 27 Basic/Core owners, 27 Advanced owners, all 27 exact `live_sessions/Ancient-Indian-History/` learning editions, the Master Chronology, revision chart, answer-worthiness audit, and all 78 catalogued Ancient-History solved-PYQ routes (2013-2026).
+> **Coverage audit:** Basic 27/27; Advanced 27/27; exact live sessions 27/27; solved PYQs 78/78 distinct anchors (2013-2026). Disputed and source-conflicted details remain qualified.
 
 ## 1. 60-Second Master Rail
 
@@ -1316,7 +1316,174 @@ Stone tools -> microliths -> farming/village -> copper-stone villages
 
 
 
-## 6. Cross-Topic Mains Synthesis Bank
+## 6. Advanced Depth + Live-Session Revision Layer
+
+> The concise Core revision above is supplemented here with one advanced guardrail and one live-session learning/revision point for every topic. Each entry links to its Basic owner, Advanced owner and the exact `live_sessions/` edition.
+
+### 01. Importance and Historiography
+
+- **Advanced guardrail:** Test the historian's question, archive and proof standard; reject both colonial denigration and reverse over-glorification.
+- **Live-session synthesis:** Treat continuity as a question to prove, not an assumption; heritage preservation does not justify restoring past social hierarchies.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/01_Importance-and-Historiography.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/01_Importance-and-Historiography.md) | [Live session: Importance Historiography](../live_sessions/Ancient-Indian-History/01-Importance-Historiography/Learning-Session-Live-Edition.md)
+
+### 02. Sources of Ancient Indian History
+
+- **Advanced guardrail:** A surviving source is not automatically decisive: assess genre, date, purpose, scale and representativeness; triangulate only where evidence overlaps.
+- **Live-session synthesis:** Build from trace to claim with an evidence ladder; no source class has a permanent hierarchy independent of the question.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/02_Sources-of-Ancient-Indian-History.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/02_Sources-of-Ancient-Indian-History.md) | [Live session: Sources of Ancient Indian History](../live_sessions/Ancient-Indian-History/02-Sources-of-Ancient-Indian-History/Learning-Session-Live-Edition.md)
+
+### 03. Geographical Setting and Ecology
+
+- **Advanced guardrail:** Geography conditions rather than dictates history; distinguish ecological opportunity, routes/barriers and human choices across regional settings.
+- **Live-session synthesis:** Test determinism against possibilism and relational explanations; a shared period does not make distant regions one culture.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/03_Geographical-Setting-and-Ecology.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/03_Geographical-Setting-and-Ecology.md) | [Live session: Geographical Setting Ecology](../live_sessions/Ancient-Indian-History/03-Geographical-Setting-Ecology/Learning-Session-Live-Edition.md)
+
+### 04. Stone Age Palaeolithic Mesolithic
+
+- **Advanced guardrail:** Avoid a universal linear ladder or treating archaeological phases as peoples; date artefacts in context, and qualify disputed Mesolithic domestication claims.
+- **Live-session synthesis:** Separate deep-time phase, tool assemblage, species and social identity; continuity and local sequences matter as much as change.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/04_Stone-Age-Palaeolithic-Mesolithic.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/04_Stone-Age-Palaeolithic-Mesolithic.md) | [Live session: Stone Age Palaeolithic Mesolithic](../live_sessions/Ancient-Indian-History/04-Stone-Age-Palaeolithic-Mesolithic/Learning-Session-Live-Edition.md)
+
+### 05. Neolithic and Chalcolithic Cultures
+
+- **Advanced guardrail:** Neolithic labels are analytical, not ethnic; dates and combinations of cultivation, herding, pottery and settlement differ regionally.
+- **Live-session synthesis:** Food production was a prolonged, varied process, not a single checklist or a uniform "Neolithic Revolution".
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/05_Neolithic-and-Chalcolithic-Cultures.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/05_Neolithic-and-Chalcolithic-Cultures.md) | [Live session: Neolithic Chalcolithic Cultures](../live_sessions/Ancient-Indian-History/05-Neolithic-Chalcolithic-Cultures/Learning-Session-Live-Edition.md)
+
+### 06. Harappan Civilization
+
+- **Advanced guardrail:** Harappan polity and religion remain debated; no confirmed king/palace. The Great Bath is safer than "granary/dockyard" labels; Dholavira complicates standard town templates.
+- **Live-session synthesis:** Read a silent, regionally connected civilisation through multiple evidence classes and a multi-causal transformation, not a simple rise-and-fall story.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/06_Harappan-Civilization.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/06_Harappan-Civilization.md) | [Live session: Harappan Civilization](../live_sessions/Ancient-Indian-History/06-Harappan-Civilization/Learning-Session-Live-Edition.md)
+
+### 07. Aryan Problem and Identity
+
+- **Advanced guardrail:** Keep language, people, material culture and genetic ancestry distinct; no single genetic sample settles migration history or makes pottery an ethnic label.
+- **Live-session synthesis:** The "Aryan problem" is a matching problem: state what is secure, probable and unresolved instead of collapsing unlike categories.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/07_Aryan-Problem-and-Identity.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/07_Aryan-Problem-and-Identity.md) | [Live session: Aryan Problem Identity](../live_sessions/Ancient-Indian-History/07-Aryan-Problem-Identity/Learning-Session-Live-Edition.md)
+
+### 08. Rig Vedic Age
+
+- **Advanced guardrail:** Rigvedic hymns are oral ritual-poetic sources, not a modern chronicle; date textual layers and qualify social inferences.
+- **Live-session synthesis:** Use several chronological clocks and a confidence ladder; Sapta-Sindhu is a river-world, not seven fixed provinces.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/08_Rig-Vedic-Age.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/08_Rig-Vedic-Age.md) | [Live session: Rig Vedic Age](../live_sessions/Ancient-Indian-History/08-Rig-Vedic-Age/Learning-Session-Live-Edition.md)
+
+### 09. Later Vedic Phase
+
+- **Advanced guardrail:** PGW is a material marker, not a map of all later Vedic people; texts are layered and ritual prescription is not universal practice.
+- **Live-session synthesis:** Explain eastward movement through settlement, surplus and political change without depicting the Ganga region as empty.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/09_Later-Vedic-Phase.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/09_Later-Vedic-Phase.md) | [Live session: Later Vedic Phase](../live_sessions/Ancient-Indian-History/09-Later-Vedic-Phase/Learning-Session-Live-Edition.md)
+
+### 10. Jainism and Buddhism
+
+- **Advanced guardrail:** Read Jainism and Buddhism as diverse shramana traditions shaped by doctrine, social setting and patronage, not simply as anti-Brahmanical revolts.
+- **Live-session synthesis:** Begin with source genre and historical clocks; connect renunciation to the wider social field without reducing it to one cause.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/10_Jainism-and-Buddhism.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/10_Jainism-and-Buddhism.md) | [Live session: Jainism Buddhism](../live_sessions/Ancient-Indian-History/10-Jainism-Buddhism/Learning-Session-Live-Edition.md)
+
+### 11. Mahajanapadas and Rise of Magadha
+
+- **Advanced guardrail:** Magadha's rise was conjunctural: fertile lands, river routes, resources, elephants and political strategy, not an iron monopoly.
+- **Live-session synthesis:** Separate textual lists, ruler traditions and archaeology; convert a people into territorial power only with graded evidence.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/11_Mahajanapadas-and-Rise-of-Magadha.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/11_Mahajanapadas-and-Rise-of-Magadha.md) | [Live session: Mahajanapadas Rise of Magadha](../live_sessions/Ancient-Indian-History/11-Mahajanapadas-Rise-of-Magadha/Learning-Session-Live-Edition.md)
+
+### 12. Iranian and Macedonian Invasions
+
+- **Advanced guardrail:** Distinguish Achaemenid incorporation/claims from Alexander's campaign and later Greek narratives; Greek visibility is not Greek political dominance.
+- **Live-session synthesis:** Treat the episodes as two interventions with different evidence ladders, not one undifferentiated "invasion".
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/12_Iranian-and-Macedonian-Invasions.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/12_Iranian-and-Macedonian-Invasions.md) | [Live session: Iranian Macedonian Invasions](../live_sessions/Ancient-Indian-History/12-Iranian-Macedonian-Invasions/Learning-Session-Live-Edition.md)
+
+### 13. State and Varna Society Age of Buddha
+
+- **Advanced guardrail:** Gana-sanghas were not modern democracies; normative varna texts cannot be read as a complete account of lived social practice.
+- **Live-session synthesis:** Link village production, surplus, towns, state formation and social ranking while triangulating unequal sources.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/13_State-and-Varna-Society-Age-of-Buddha.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/13_State-and-Varna-Society-Age-of-Buddha.md) | [Live session: State and Varna Society Age of Buddha](../live_sessions/Ancient-Indian-History/13-State-and-Varna-Society-Age-of-Buddha/Learning-Session-Live-Edition.md)
+
+### 14. Mauryan Empire
+
+- **Advanced guardrail:** Mauryan reach was uneven; the Arthashastra is not a verbatim Mauryan constitution, and its date/fit are debated.
+- **Live-session synthesis:** Give inscriptions, archaeology and texts different jobs; preserve chronological uncertainty rather than forcing a single ruler-list.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/14_Mauryan-Empire.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/14_Mauryan-Empire.md) | [Live session: Mauryan Empire](../live_sessions/Ancient-Indian-History/14-Mauryan-Empire/Learning-Session-Live-Edition.md)
+
+### 15. Significance and Decline of Maurya Rule
+
+- **Advanced guardrail:** Separate Ashoka's death (c. 232 BCE) from the end of Mauryan rule (c. 187/185 BCE); financial crisis and pacifism are not proven monocausal explanations.
+- **Live-session synthesis:** Use three clocks and an uneven archive; assess significance without assuming a uniformly administered empire.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/15_Significance-and-Decline-of-Maurya-Rule.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/15_Significance-and-Decline-of-Maurya-Rule.md) | [Live session: Significance Decline Mauryan Rule](../live_sessions/Ancient-Indian-History/15-Significance-Decline-Mauryan-Rule/Learning-Session-Live-Edition.md)
+
+### 16. Central Asian Contacts Kushanas
+
+- **Advanced guardrail:** Model several Central Asian entrants and regional branches; coinage combines Indian, Iranian and Greek motifs rather than showing cultural isolation.
+- **Live-session synthesis:** Treat the north-west as a connected frontier and compare source types before building a succession of rulers.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/16_Central-Asian-Contacts-Kushanas.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/16_Central-Asian-Contacts-Kushanas.md) | [Live session: Central Asian Contacts Indo Greeks Shakas Kushanas](../live_sessions/Ancient-Indian-History/16-Central-Asian-Contacts-Indo-Greeks-Shakas-Kushanas/Learning-Session-Live-Edition.md)
+
+### 17. Satavahanas and the Deccan
+
+- **Advanced guardrail:** Satavahana chronology remains debated; matronymics do not by themselves prove matriarchy, and prashastis are eulogies with historical clues.
+- **Live-session synthesis:** Use inscriptions, coins and archaeology together; place political conflict in Deccan corridors and localities.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/17_Satavahanas-and-the-Deccan.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/17_Satavahanas-and-the-Deccan.md) | [Live session: Satavahanas Deccan](../live_sessions/Ancient-Indian-History/17-Satavahanas-Deccan/Learning-Session-Live-Edition.md)
+
+### 18. Sangam Age Deep South
+
+- **Advanced guardrail:** Sangam poems are not annals; Roman artefacts prove contact, not a Roman colony, and literary evidence needs archaeological control.
+- **Live-session synthesis:** Read Tamilakam through an evidence matrix that distinguishes genre, chronology, trade, political lineages and social practice.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/18_Sangam-Age-Deep-South.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/18_Sangam-Age-Deep-South.md) | [Live session: Sangam Age and the Deep South](../live_sessions/Ancient-Indian-History/18-Sangam-Age-and-the-Deep-South/Learning-Session-Live-Edition.md)
+
+### 19. Crafts Commerce Urban Growth
+
+- **Advanced guardrail:** Trade markers establish contact, not the nationality of each trader or a foreign settlement; avoid assuming universal monetisation.
+- **Live-session synthesis:** Explain urban growth through regional paths, hinterlands and multiple time horizons rather than one sealed economic cycle.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/19_Crafts-Commerce-Urban-Growth.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/19_Crafts-Commerce-Urban-Growth.md) | [Live session: Crafts Commerce Urban Growth](../live_sessions/Ancient-Indian-History/19-Crafts-Commerce-Urban-Growth/Learning-Session-Live-Edition.md)
+
+### 20. Gupta Empire
+
+- **Advanced guardrail:** Samudragupta's prashasti describes different modes of subordination, not universal direct annexation; the "Golden Age" label needs domain and social qualification.
+- **Live-session synthesis:** Treat Gupta dates and genealogies as reasoned reconstructions; court sources illuminate power but also have limits.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/20_Gupta-Empire.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/20_Gupta-Empire.md) | [Live session: Gupta Empire](../live_sessions/Ancient-Indian-History/20-Gupta-Empire/Learning-Session-Live-Edition.md)
+
+### 21. Life and Culture in Gupta Age
+
+- **Advanced guardrail:** Elite literary, scientific and artistic achievement does not equal universal social progress; distinguish normative ideals from practice.
+- **Live-session synthesis:** Read each source for both visibility and silence, especially on varna/jati, gender and everyday life.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/21_Life-and-Culture-in-Gupta-Age.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/21_Life-and-Culture-in-Gupta-Age.md) | [Live session: Life Culture Gupta Age](../live_sessions/Ancient-Indian-History/21-Life-Culture-Gupta-Age/Learning-Session-Live-Edition.md)
+
+### 22. Post Gupta Harsha and Eastern India
+
+- **Advanced guardrail:** Reject the "dark age" label: Harsha's hegemony, alliances and court claims do not equal uniform sovereignty; Bana is a court poet.
+- **Live-session synthesis:** Regionalisation and source disagreement are evidence to analyse, not defects to erase.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/22_Post-Gupta-Harsha-and-Eastern-India.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/22_Post-Gupta-Harsha-and-Eastern-India.md) | [Live session: Post Gupta India Harsha and Eastern India](../live_sessions/Ancient-Indian-History/22-Post-Gupta-India-Harsha-and-Eastern-India/Learning-Session-Live-Edition.md)
+
+### 23. Peninsular India Pallavas Chalukyas
+
+- **Advanced guardrail:** Read temple architecture with political economy and regional power; eulogistic inscriptions such as Aihole require source criticism.
+- **Live-session synthesis:** Begin with zones, routes and geography, not modern state boundaries, and connect architectural change to political formations.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/23_Peninsular-India-Pallavas-Chalukyas.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/23_Peninsular-India-Pallavas-Chalukyas.md) | [Live session: Peninsular India Pallavas Chalukyas](../live_sessions/Ancient-Indian-History/23-Peninsular-India-Pallavas-Chalukyas/Learning-Session-Live-Edition.md)
+
+### 24. Developments in Philosophy
+
+- **Advanced guardrail:** Astika/nastika are historical classifications, not simply theist/atheist labels; distinguish doctrines and avoid false founder/date certainty.
+- **Live-session synthesis:** Use multiple chronological clocks; manuscript survival itself is historical evidence, not proof of a doctrine's origin date.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/24_Developments-in-Philosophy.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/24_Developments-in-Philosophy.md) | [Live session: Developments in Philosophy](../live_sessions/Ancient-Indian-History/24-Developments-in-Philosophy/Learning-Session-Live-Edition.md)
+
+### 25. Cultural Interaction with Asia
+
+- **Advanced guardrail:** Replace one-way "Greater India" diffusion with selective local adoption, adaptation and reciprocal exchange.
+- **Live-session synthesis:** Map carriers and routes as a circuit; keep local agency central to cultural interaction.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/25_Cultural-Interaction-with-Asia.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/25_Cultural-Interaction-with-Asia.md) | [Live session: Cultural Interaction with Asian Countries](../live_sessions/Ancient-Indian-History/25-Cultural-Interaction-with-Asian-Countries/Learning-Session-Live-Edition.md)
+
+### 26. From Ancient to Medieval Legacy
+
+- **Advanced guardrail:** The ancient-to-medieval transition was gradual and regionally varied; land grants matter, but "feudalism" and urban decline require qualification.
+- **Live-session synthesis:** Reject one universal start date; compare regional chronologies and track continuity alongside social and political change.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/26_From-Ancient-to-Medieval-Legacy.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/26_From-Ancient-to-Medieval-Legacy.md) | [Live session: From Ancient to Medieval Social Change and Legacy](../live_sessions/Ancient-Indian-History/26-From-Ancient-to-Medieval-Social-Change-and-Legacy/Learning-Session-Live-Edition.md)
+
+### 27. Imperial Cholas State Society Economy and Maritime Power
+
+- **Advanced guardrail:** Chola local bodies were hierarchical, not modern democracy; inscriptions are purpose-built and normative rules do not prove universal practice.
+- **Live-session synthesis:** Separate Chola periods and core/frontier evidence; assess maritime projection as strategic reach, not permanent overseas empire.
+- **Sources:** [Basic owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/basic/27_Imperial-Cholas-State-Society-Economy-and-Maritime-Power.md) | [Advanced owner](../upsc-ai-kit/knowledge/Ancient-Indian-History/advanced/27_Chola-State-Formation-Locality-Debates-and-Indian-Ocean-Networks.md) | [Live session: Imperial Cholas State Society Economy and Maritime Power](../live_sessions/Ancient-Indian-History/27-Imperial-Cholas-State-Society-Economy-and-Maritime-Power/Learning-Session-Live-Edition.md)
+
+
+## 7. Cross-Topic Mains Synthesis Bank
 
 | Demand family | Build the answer with |
 |---|---|
@@ -1361,7 +1528,159 @@ Stone tools -> microliths -> farming/village -> copper-stone villages
 
 > The 2026 Prelims key held in the repository is provisional; this grid records routing only and no inferred answer letter.
 
-## 8. 20/15/10-Mark Answer Formula
+## 9. Complete Solved Ancient-History PYQ Route Index (2013-2026)
+
+> **Coverage:** 78 distinct linked question records from the 15 Ancient-History topic catalogues, spanning Prelims and GS-I Mains from 2013 through 2026. This is the repository's routed Ancient-History corpus, not a claim that every question in every UPSC paper belongs to this subject. Follow each exact question link for the complete solution. The 2026 Prelims key remains provisional; no answer letter is inferred here.
+
+### 2013
+
+| Topic route | Solved question |
+|---|---|
+| [Sangam age / deep South](../solved_pyqs/topics/ancient-history/sangam-age-deep-south.md) | [Q1. Though not very useful from the point of view of a connected political history of South India, the Sangam Literature portrays the social and economic conditions of its time with remarkable vividness. Comment.](../solved_pyqs/papers/2013/mains-gs1.md#2013-mains-gs1-q01) |
+| [Imperial Cholas](../solved_pyqs/topics/ancient-history/imperial-cholas-state-society-economy-and-maritime-power.md) | [Q2(b). Chola architecture represents a high watermark in the evolution of temple architecture. Discuss.](../solved_pyqs/papers/2013/mains-gs1.md#2013-mains-gs1-q02b) |
+| [Post-Gupta / Harsha / eastern India](../solved_pyqs/topics/ancient-history/post-gupta-harsha-and-eastern-india.md) | [Q6. The Chinese traveller Yuan Chwang (Hiuen Tsang) who visited India recorded the general conditions and...](../solved_pyqs/papers/2013/prelims-gs1.md#2013-prelims-gs1-q006) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q37. Which one of the following describes best the concept of Nirvana in Buddhism?](../solved_pyqs/papers/2013/prelims-gs1.md#2013-prelims-gs1-q037) |
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q45. Which of the following characterizes/characterize the people of Indus Civilization? 1. They possessed...](../solved_pyqs/papers/2013/prelims-gs1.md#2013-prelims-gs1-q045) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q47. Which of the following statements is/are applicable to Jain doctrine? 1. The surest way of annihilatin...](../solved_pyqs/papers/2013/prelims-gs1.md#2013-prelims-gs1-q047) |
+
+### 2014
+
+| Topic route | Solved question |
+|---|---|
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q1. To what extent has the urban planning and culture of the Indus Valley Civilization provided inputs to the present day urbanization? Discuss.](../solved_pyqs/papers/2014/mains-gs1.md#2014-mains-gs1-q01) |
+| [Crafts, commerce & urban growth](../solved_pyqs/topics/ancient-history/crafts-commerce-urban-growth.md) | [Q3. Taxila university was one of the oldest universities of the world with which were associated a number of renowned learned personalities of different disciplines. Its strategic location caused its fame to flourish, but unlike Nalanda, it is not considered as a university in the modern sense. Discuss.](../solved_pyqs/papers/2014/mains-gs1.md#2014-mains-gs1-q03) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q25. Which of the following Kingdoms were associated With the life of the Buddha?](../solved_pyqs/papers/2014/prelims-gs1.md#2014-prelims-gs1-q025) |
+| [Developments in philosophy](../solved_pyqs/topics/ancient-history/upanishads-and-developments-in-philosophy.md) | [Q54. The national motto of India, ‘Satyameva Jayate’ inscribed below the Emblem of India is taken...](../solved_pyqs/papers/2014/prelims-gs1.md#2014-prelims-gs1-q054) |
+
+### 2015
+
+| Topic route | Solved question |
+|---|---|
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q1. The ancient civilization in Indian sub-continent differed from those of Egypt, Mesopotamia and Greece in that its culture and traditions have been preserved without a breakdown to the present day. Comment.](../solved_pyqs/papers/2015/mains-gs1.md#2015-mains-gs1-q01) |
+| [Stone Age / human evolution](../solved_pyqs/topics/ancient-history/stone-age-and-human-evolution.md) | [Q2. Mesolithic rock cut architecture of India not only reflects the cultural life of the times but also a fine aesthetic sense comparable to modern painting. Critically evaluate this comment.](../solved_pyqs/papers/2015/mains-gs1.md#2015-mains-gs1-q02) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q39. Kingdoms were associated with the life of the Buddha?](../solved_pyqs/papers/2015/prelims-gs1.md#2015-prelims-gs1-q039) |
+| [Post-Gupta / Harsha / eastern India](../solved_pyqs/topics/ancient-history/post-gupta-harsha-and-eastern-india.md) | [Q55. Indian history, which of the following is/are the essential element/elements of the...](../solved_pyqs/papers/2015/prelims-gs1.md#2015-prelims-gs1-q055) |
+
+### 2016
+
+| Topic route | Solved question |
+|---|---|
+| [Mauryan Empire / Ashokan inscriptions](../solved_pyqs/topics/ancient-history/ashokan-inscriptions-mauryan-history.md) | [Q39. Decipherment of Ashokan edicts](../solved_pyqs/papers/2016/prelims-gs1.md#2016-prelims-gs1-q039) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q50. Bodhisattva and Maitreya](../solved_pyqs/papers/2016/prelims-gs1.md#2016-prelims-gs1-q050) |
+
+### 2017
+
+| Topic route | Solved question |
+|---|---|
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q1. How do you justify the view that the level of excellence of the Gupta numismatic art is not at all noticeable in later times?](../solved_pyqs/papers/2017/mains-gs1.md#2017-mains-gs1-q01) |
+| [Rig Vedic age](../solved_pyqs/topics/ancient-history/rig-vedic-age.md) | [Q2. Rigvedic Aryans and Indus Valley cultural differences](../solved_pyqs/papers/2017/prelims-gs1.md#2017-prelims-gs1-q002) |
+| [Pallavas and Chalukyas](../solved_pyqs/topics/ancient-history/peninsular-india-pallavas-chalukyas.md) | [Q51. Motupalli port under the Kakatiyas](../solved_pyqs/papers/2017/prelims-gs1.md#2017-prelims-gs1-q051) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q53. Sautrantika, Sammitiya and Buddhist schools](../solved_pyqs/papers/2017/prelims-gs1.md#2017-prelims-gs1-q053) |
+
+### 2018
+
+| Topic route | Solved question |
+|---|---|
+| [Sources of Ancient Indian History](../solved_pyqs/topics/ancient-history/sources-of-ancient-indian-history.md) | [Q2. Assess the importance of the accounts of the Chinese and Arab travellers in the reconstruction of the history of India.](../solved_pyqs/papers/2018/mains-gs1.md#2018-mains-gs1-q02) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q71. Sthanakvasi sect and its religious affiliation](../solved_pyqs/papers/2018/prelims-gs1.md#2018-prelims-gs1-q71) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q74. Maitreya as future Buddha in Buddhist tradition](../solved_pyqs/papers/2018/prelims-gs1.md#2018-prelims-gs1-q74) |
+
+### 2019
+
+| Topic route | Solved question |
+|---|---|
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q7. Identification of non-Harappan archaeological site](../solved_pyqs/papers/2019/prelims-gs1.md#2019-prelims-gs1-q07) |
+| [Mauryan Empire / Ashokan inscriptions](../solved_pyqs/topics/ancient-history/ashokan-inscriptions-mauryan-history.md) | [Q8. Ashoka stone portrait in relief sculpture inscriptions](../solved_pyqs/papers/2019/prelims-gs1.md#2019-prelims-gs1-q08) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q9. Mahayana Buddhism doctrines and characteristic features](../solved_pyqs/papers/2019/prelims-gs1.md#2019-prelims-gs1-q09) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q10. Forced labour Vishti system in Gupta period](../solved_pyqs/papers/2019/prelims-gs1.md#2019-prelims-gs1-q10) |
+| [Stone Age / human evolution](../solved_pyqs/topics/ancient-history/stone-age-and-human-evolution.md) | [Q92. Denisovan ancient human species scientific reference](../solved_pyqs/papers/2019/prelims-gs1.md#2019-prelims-gs1-q92) |
+
+### 2020
+
+| Topic route | Solved question |
+|---|---|
+| [Post-Gupta / Harsha / eastern India](../solved_pyqs/topics/ancient-history/post-gupta-harsha-and-eastern-india.md) | [Q2. Pala period is the most significant phase in the history of Buddhism in India. Enumerate.](../solved_pyqs/papers/2020/mains-gs1.md#2020-mains-gs1-q02) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q22. Buddhist sects Sthaviravadins Mahasanghika and Mahayana links](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q22) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q24. Chronological order Pratihara Pallava Chola Pala dynasties](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q24) |
+| [Crafts, commerce & urban growth](../solved_pyqs/topics/ancient-history/crafts-commerce-urban-growth.md) | [Q25. Hundi instrument definition in post-Harsha period sources](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q25) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q29. Kulyavapa Dronavapa land measurement terms ancient India](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q29) |
+| [Mauryan Empire / Ashokan inscriptions](../solved_pyqs/topics/ancient-history/ashokan-inscriptions-mauryan-history.md) | [Q30. Royal inscription on religious tolerance and self-glorification](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q30) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q31. Paramitas as perfections on Bodhisattva path in Buddhism](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q31) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q36. Ancient scholars Panini Amarasimha Kalidasa dynasty associations](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q36) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q71. Cultural terms Parivrajaka Shramana Upasaka ancient India](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q71) |
+| [Crafts, commerce & urban growth](../solved_pyqs/topics/ancient-history/crafts-commerce-urban-growth.md) | [Q82. Gupta period port towns Ghantasala Kadura Chaul trade](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q82) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q97. Historical places Bhilsa Dwarasamudra Girinagar Sthanesvara state matching](../solved_pyqs/papers/2020/prelims-gs1.md#2020-prelims-gs1-q97) |
+
+### 2021
+
+| Topic route | Solved question |
+|---|---|
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q32. Indus Valley site ancient water harvesting system](../solved_pyqs/papers/2021/prelims-gs1.md#2021-prelims-gs1-q32) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q34. Kingdoms of Northern India after Gupta decline](../solved_pyqs/papers/2021/prelims-gs1.md#2021-prelims-gs1-q34) |
+| [Sources of Ancient Indian History](../solved_pyqs/topics/ancient-history/sources-of-ancient-indian-history.md) | [Q37. Prehistoric sites Burzahom Chandraketugarh Ganeshwar features](../solved_pyqs/papers/2021/prelims-gs1.md#2021-prelims-gs1-q37) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q40. Mitakshara and Dayabhaga property inheritance systems](../solved_pyqs/papers/2021/prelims-gs1.md#2021-prelims-gs1-q40) |
+
+### 2022
+
+| Topic route | Solved question |
+|---|---|
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q12. Discuss the main contributions of Gupta period and Chola period to Indian heritage and culture.](../solved_pyqs/papers/2022/mains-gs1.md#2022-mains-gs1-q12) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q55. Jaina canonical texts identification from ancient literature](../solved_pyqs/papers/2022/prelims-gs1.md#2022-prelims-gs1-q55) |
+| [Developments in philosophy](../solved_pyqs/topics/ancient-history/upanishads-and-developments-in-philosophy.md) | [Q56. Religious scholars Aryadeva Dignaga Nathamuni identity](../solved_pyqs/papers/2022/prelims-gs1.md#2022-prelims-gs1-q56) |
+| [Mauryan Empire / Ashokan inscriptions](../solved_pyqs/topics/ancient-history/ashokan-inscriptions-mauryan-history.md) | [Q60. Kautilya Arthashastra provisions on slavery and legal status](../solved_pyqs/papers/2022/prelims-gs1.md#2022-prelims-gs1-q60) |
+| [Mauryan Empire / Ashokan inscriptions](../solved_pyqs/topics/ancient-history/ashokan-inscriptions-mauryan-history.md) | [Q91. Ashoka major rock edicts and location by Indian state](../solved_pyqs/papers/2022/prelims-gs1.md#2022-prelims-gs1-q91) |
+| [Sangam age / deep South](../solved_pyqs/topics/ancient-history/sangam-age-deep-south.md) | [Q93. Sangam literature characteristics in ancient South India](../solved_pyqs/papers/2022/prelims-gs1.md#2022-prelims-gs1-q93) |
+
+### 2023
+
+| Topic route | Solved question |
+|---|---|
+| [Geographical setting & ecology](../solved_pyqs/topics/ancient-history/geographical-setting-and-ecology-ancient-india.md) | [Q1. Explain the role of geographical factors towards the development of Ancient India.](../solved_pyqs/papers/2023/mains-gs1.md#2023-mains-gs1-q01) |
+| [Rig Vedic age](../solved_pyqs/topics/ancient-history/rig-vedic-age.md) | [Q11. What are the main features of Vedic society and religion? Do you think some of the features are still prevailing in Indian society?](../solved_pyqs/papers/2023/mains-gs1.md#2023-mains-gs1-q11) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q41. Dhanyakataka Buddhist centre Mahasanghikas regional location](../solved_pyqs/papers/2023/prelims-gs1.md#2023-prelims-gs1-q41) |
+| [Sangam age / deep South](../solved_pyqs/topics/ancient-history/sangam-age-deep-south.md) | [Q43. Ancient South Indian Sangam-age ports Korkai Poompuhar Muchiri](../solved_pyqs/papers/2023/prelims-gs1.md#2023-prelims-gs1-q43) |
+| [Sangam age / deep South](../solved_pyqs/topics/ancient-history/sangam-age-deep-south.md) | [Q44. Vattakirutal practice described in Sangam poetry](../solved_pyqs/papers/2023/prelims-gs1.md#2023-prelims-gs1-q44) |
+| [Sources of Ancient Indian History](../solved_pyqs/topics/ancient-history/sources-of-ancient-indian-history.md) | [Q46. Ancient Indian literary works matched with their authors](../solved_pyqs/papers/2023/prelims-gs1.md#2023-prelims-gs1-q46) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q47. Jainism belief souls in rocks water natural objects](../solved_pyqs/papers/2023/prelims-gs1.md#2023-prelims-gs1-q47) |
+
+### 2024
+
+| Topic route | Solved question |
+|---|---|
+| [Rig Vedic age](../solved_pyqs/topics/ancient-history/rig-vedic-age.md) | [Q1. Underline the changes in the field of society and economy from the Rig Vedic to the later Vedic period.](../solved_pyqs/papers/2024/mains-gs1.md#2024-mains-gs1-q01) |
+| [Pallavas and Chalukyas](../solved_pyqs/topics/ancient-history/peninsular-india-pallavas-chalukyas.md) | [Q2. Estimate the contribution of Pallavas of Kanchi for the development of art and literature of South India.](../solved_pyqs/papers/2024/mains-gs1.md#2024-mains-gs1-q02) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q54. Epithets of Gautama Buddha (Nayaputta, Shakyamuni, Tathagata)](../solved_pyqs/papers/2024/prelims-gs1.md#2024-prelims-gs1-q54) |
+| [Sources of Ancient Indian History](../solved_pyqs/topics/ancient-history/sources-of-ancient-indian-history.md) | [Q55. Archaeological Site-State-Description matching (Chandraketugarh, Inamgaon, Mangadu, Salihundam)](../solved_pyqs/papers/2024/prelims-gs1.md#2024-prelims-gs1-q55) |
+| [Developments in philosophy](../solved_pyqs/topics/ancient-history/upanishads-and-developments-in-philosophy.md) | [Q58. Upanishads - parables and chronology relative to the Puranas](../solved_pyqs/papers/2024/prelims-gs1.md#2024-prelims-gs1-q58) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q64. Sanghabhuti's commentary (Sarvastivada Vinaya)](../solved_pyqs/papers/2024/prelims-gs1.md#2024-prelims-gs1-q64) |
+
+### 2025
+
+| Topic route | Solved question |
+|---|---|
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q1. Discuss the salient features of the Harappan architecture.](../solved_pyqs/papers/2025/mains-gs1.md#2025-mains-gs1-q01) |
+| [Crafts, commerce & urban growth](../solved_pyqs/topics/ancient-history/crafts-commerce-urban-growth.md) | [Q13. The 'Araghatta' irrigation device](../solved_pyqs/papers/2025/prelims-gs1.md#2025-prelims-gs1-q13) |
+| [Pallavas and Chalukyas](../solved_pyqs/topics/ancient-history/peninsular-india-pallavas-chalukyas.md) | [Q14. Ancient ruler bearing titles Mattavilasa, Vichitrachitta, Gunabhara (Pallava)](../solved_pyqs/papers/2025/prelims-gs1.md#2025-prelims-gs1-q14) |
+| [Gupta Empire and society](../solved_pyqs/topics/ancient-history/gupta-empire.md) | [Q15. Fa-hien (Faxian) and the Gupta reign he visited](../solved_pyqs/papers/2025/prelims-gs1.md#2025-prelims-gs1-q15) |
+| [Imperial Cholas](../solved_pyqs/topics/ancient-history/imperial-cholas-state-society-economy-and-maritime-power.md) | [Q16. Ruler who led a successful military campaign against the maritime kingdom of Srivijaya (Rajendra I, Chola)](../solved_pyqs/papers/2025/prelims-gs1.md#2025-prelims-gs1-q16) |
+| [Mahajanapadas and Magadha](../solved_pyqs/topics/ancient-history/mahajanapadas-and-rise-of-magadha.md) | [Q17. Ancient India (600-322 BC) territorial region-river pairs](../solved_pyqs/papers/2025/prelims-gs1.md#2025-prelims-gs1-q17) |
+| [Mauryan Empire / Ashokan inscriptions](../solved_pyqs/topics/ancient-history/ashokan-inscriptions-mauryan-history.md) | [Q19. Ashokan inscriptions - Pradeshika, Rajuka and Yukta officers](../solved_pyqs/papers/2025/prelims-gs1.md#2025-prelims-gs1-q19) |
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q72. Mohenjo-daro 'Dancing Girl' figurine - material (bronze)](../solved_pyqs/papers/2025/prelims-gs1.md#2025-prelims-gs1-q72) |
+
+### 2026
+
+| Topic route | Solved question |
+|---|---|
+| [Mauryan Empire / Ashokan inscriptions](../solved_pyqs/topics/ancient-history/ashokan-inscriptions-mauryan-history.md) | [Q1. Analyze the importance of Ashokan inscriptions for reconstructing Mauryan history.](../solved_pyqs/papers/2026/mains-gs1.md#2026-mains-gs1-q01) |
+| [Crafts, commerce & urban growth](../solved_pyqs/topics/ancient-history/crafts-commerce-urban-growth.md) | [Q3. Pali textual and archaeological evidence for coins and money economy](../solved_pyqs/papers/2026/prelims-gs1.md#2026-prelims-gs1-q03) |
+| [Jainism and Buddhism](../solved_pyqs/topics/ancient-history/jainism-and-buddhism.md) | [Q5. Jain classification of the four principal forms of existence](../solved_pyqs/papers/2026/prelims-gs1.md#2026-prelims-gs1-q05) |
+| [Harappan civilisation](../solved_pyqs/topics/ancient-history/harappan-civilization.md) | [Q8. Harappan household artefacts, weights, construction, and social inferences](../solved_pyqs/papers/2026/prelims-gs1.md#2026-prelims-gs1-q08) |
+| [Rig Vedic age](../solved_pyqs/topics/ancient-history/rig-vedic-age.md) | [Q10. Rigvedic irrigation, wells, draught animals, and supporting textual evidence](../solved_pyqs/papers/2026/prelims-gs1.md#2026-prelims-gs1-q10) |
+| [Rig Vedic age](../solved_pyqs/topics/ancient-history/rig-vedic-age.md) | [Q13. Vedic river names and their modern river identifications](../solved_pyqs/papers/2026/prelims-gs1.md#2026-prelims-gs1-q13) |
+| [Sangam age / deep South](../solved_pyqs/topics/ancient-history/sangam-age-deep-south.md) | [Q15. Early historical Tamilakam rulers and Chera, Chola, Pandya dynasties](../solved_pyqs/papers/2026/prelims-gs1.md#2026-prelims-gs1-q15) |
+| [Rig Vedic age](../solved_pyqs/topics/ancient-history/rig-vedic-age.md) | [Q20. Vedic textual origin and usage of the term kshetra-patni](../solved_pyqs/papers/2026/prelims-gs1.md#2026-prelims-gs1-q20) |
+
+## 10. 20/15/10-Mark Answer Formula
 
 ```text
 Claim / directive thesis
@@ -1379,7 +1698,7 @@ Claim / directive thesis
 - **Significance/contribution:** mechanism, concrete evidence, regional/temporal limit, historical value.
 - **Why:** rank causes; avoid a single-factor explanation.
 
-## 9. Final 10-Minute Recap
+## 11. Final 10-Minute Recap
 
 1. State Palaeolithic -> Mesolithic -> Neolithic -> Chalcolithic -> Harappan in sequence.
 2. Separate Harappan, Rig Vedic and Later Vedic evidence instead of merging them.
@@ -1390,7 +1709,7 @@ Claim / directive thesis
 7. Recall transition: Harsha -> regional kingdoms -> Pallava-Chalukya -> early-medieval local/temple networks.
 8. Recall Cholas: Kaveri base -> locality -> temples -> Bay of Bengal; not modern democracy or permanent Southeast Asian empire.
 
-## 10. Canonical Sources
+## 12. Canonical Sources
 
 - [`00_Master-Chronology.md`](../upsc-ai-kit/knowledge/Ancient-Indian-History/00_Master-Chronology.md)
 - [`REVISION-CHART_Ages-Eras-and-Distinctive-Features.md`](../upsc-ai-kit/knowledge/Ancient-Indian-History/REVISION-CHART_Ages-Eras-and-Distinctive-Features.md)

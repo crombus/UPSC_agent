@@ -829,3 +829,10 @@ format.
   extraction.
 - **External free-tier fallback:** When daily AI CLI quotas are exhausted, copy local markdown
   prompts into free web interfaces (Gemini/Claude/ChatGPT/DeepSeek) and paste results back locally.
+
+---
+
+## 12. Quick-Learning Notes & Local Rule Referencing (saved 16 November 2026)
+
+- **Local Folder Rules Precedence:** Whenever an agent is instructed to create, update, or audit notes in `quick-learning/`, the agent must reference and strictly follow the local rules defined in `quick-learning/RULES.md` and `quick-learning/QUICK_LEARNING_INSTRUCTIONS.md` before generating content. This local folder rule check is the authoritative user process.
+- **Comprehensive Source Mandate (`live_sessions/` Integration):** When authoring `quick-learning` register notes, agents must reference the corresponding comprehensive topic package in `live_sessions/<Subject>/<Topic-Key>/Learning-Session-Live-Edition.md` alongside canonical Basic and Advanced owners (`upsc-ai-kit/knowledge/<Subject>/`). Extract its deep pedagogical breakdown, visual maps, objections, counter-arguments, and edge-case traps, while distilling out all narrative bloat into high-density register notes following the 9-part standard.
