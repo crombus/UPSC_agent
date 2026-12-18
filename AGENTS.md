@@ -11,6 +11,14 @@ path of every file created or modified while completing that command. If no file
 `Files changed: none`. This applies to audits, knowledge edits, trackers, tools, exams, notes and
 PDF work—not only exports.
 
+## Mandatory Knowledge Update Log
+
+Whenever **any** file under `upsc-ai-kit\knowledge\` is created, modified, renamed or deleted, it is
+**mandatory** to record the update at the top of `upsc-ai-kit\knowledge\KNOWLEDGE-UPDATES-LOG.md`
+(reverse-chronological order). Every entry must state the date, trigger/context, **exact change
+specifics** (what facts, concepts, rulings, PYQ routes or sync items changed), and the **exact
+repository-relative path of every file changed**.
+
 ## Quick-Glance Tree Charts
 
 - Trigger: `Export Tree Chart: <Subject> — <Topic>` or a request to export/create a concise tree

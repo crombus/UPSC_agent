@@ -836,3 +836,11 @@ format.
 
 - **Local Folder Rules Precedence:** Whenever an agent is instructed to create, update, or audit notes in `quick-learning/`, the agent must reference and strictly follow the local rules defined in `quick-learning/RULES.md` and `quick-learning/QUICK_LEARNING_INSTRUCTIONS.md` before generating content. This local folder rule check is the authoritative user process.
 - **Comprehensive Source Mandate (`live_sessions/` Integration):** When authoring `quick-learning` register notes, agents must reference the corresponding comprehensive topic package in `live_sessions/<Subject>/<Topic-Key>/Learning-Session-Live-Edition.md` alongside canonical Basic and Advanced owners (`upsc-ai-kit/knowledge/<Subject>/`). Extract its deep pedagogical breakdown, visual maps, objections, counter-arguments, and edge-case traps, while distilling out all narrative bloat into high-density register notes following the 9-part standard.
+
+---
+
+## 13. Mandatory Knowledge Update Log (saved 19 December 2026)
+
+- **Central Log File:** `upsc-ai-kit/knowledge/KNOWLEDGE-UPDATES-LOG.md` (reverse-chronological order, newest entry on top).
+- **Mandatory Recording:** Whenever **any** file under `upsc-ai-kit/knowledge/` is created, modified, renamed, or deleted, the agent **must** record an entry in `KNOWLEDGE-UPDATES-LOG.md` in the same task/commit.
+- **Required Fields per Entry:** Date, trigger/context, **exact change specifics** (what was added, corrected, or synced), and the **exact repository-relative paths of every changed file**.
