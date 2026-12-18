@@ -44,6 +44,9 @@ legally distinct.
 | ✅ **Indian Carbon Market (ICM) / Carbon Credit Trading Scheme (CCTS)** | India's domestic carbon market framework, enabled by the Energy Conservation (Amendment) Act, 2022 and given effect by the **Carbon Credit Trading Scheme notified in June 2023**. It has a **dual structure**: a **compliance mechanism** for obligated energy-intensive entities and an **offset mechanism** for voluntary registration by non-obligated entities (Economic Survey 2025-26, Ch. 10). |
 | ✅ **Baseline-and-credit vs cap-and-trade** | India's compliance mechanism is an **emission-intensity baseline-and-credit** system: obligated entities receive a **greenhouse gas emission intensity (GEI) target** (tCO₂e per unit of output). Those who beat their target become eligible for **Carbon Credit Certificates (CCCs)**, denominated in **tonnes of CO₂ equivalent**; those who miss it must acquire and surrender certificates. The Scheme and CERC regulations provide for exchange trading. ⚠️ This is **not** cap-and-trade — there is no absolute economy-wide emissions cap. |
 | ✅ **Carbon Credit Certificate (CCC)** | The tradable instrument under the CCTS, denominated in tCO₂e. Distinguish it from a **green credit** (Green Credit Rules, 2023 — rewards specified environmental actions, not tCO₂e) and from an **Energy Saving Certificate/ESCert** under PAT. BEE material defines one ESCert as the energy-saving attribute of one metric tonne of oil equivalent; it is not a carbon-denominated certificate. |
+| ✅ **Scope 1, 2 and 3 emissions (GHG Protocol)** | Corporate GHG inventory boundaries: **Scope 1** = direct emissions from owned/controlled sources; **Scope 2** = indirect emissions from purchased electricity, steam, heating or cooling; **Scope 3** = all other indirect upstream and downstream value-chain emissions (purchased goods, transport, use of sold products). |
+| ✅ **Carbon offsetting vs carbon insetting** | **Offsetting** compensates a firm's emissions by buying verified reductions/removals from an *outside* project. **Insetting** finances verified emission reductions or removals *inside* the firm's own supply/value chain (for example, low-carbon inputs or supplier farm practices). |
+| ✅ **Scope 3 certificate / Environmental Attribute Certificate (EAC) & Book-and-Claim** | An EAC represents the verified environmental attribute (carbon-intensity cut) of a low-carbon fuel, material or activity separated from the physical product. Under **Book-and-Claim** chain of custody, a supplier logs the verified attribute in a central registry ("book") and a downstream corporate buyer purchases and retires the certificate to "claim" Scope 3 reduction even without taking physical delivery of that batch. |
 
 ## 3. Topic mechanism
 
@@ -76,6 +79,14 @@ legally distinct.
    steel and fertiliser. DACCS and other CDR methods are economy-wide balancing tools for
    genuinely residual emissions after feasible direct mitigation, not substitutes for broader
    decarbonisation (cross-refer Topic 20's LT-LEDS industry pathway).
+8. In corporate value-chain accounting (GHG Protocol Scope 1–3), organisations increasingly
+   encounter four **chain-of-custody** models linking physical goods to climate claims:
+   **identity preservation** and **segregation** (physical separation), **mass balance**
+   (physical mixing allowed with strict input–output accounting), and **book-and-claim**
+   (administrative decoupling via Scope 3 Environmental Attribute Certificates, e.g., in
+   Sustainable Aviation Fuel or green freight). Their validity depends on serialised
+   registries, prevention of double claiming across value-chain tiers, and preserving the
+   mitigation hierarchy (direct abatement before certificate claims).
 
 ## 4. Institutions and policy tools
 
@@ -159,6 +170,15 @@ legally distinct.
 - ✅ **Korea's ETS has been operational since 2015**; China operates a **national ETS** —
   together with the EU these are the three major reference systems India's design is compared
   against.
+- ✅ Under the **GHG Protocol**, **Scope 1** covers direct emissions, **Scope 2** covers
+  purchased energy, and **Scope 3** covers upstream/downstream value-chain emissions.
+- ✅ **Book-and-claim** decouples a verified environmental attribute certificate (EAC) from
+  physical product delivery via a registry, whereas **mass balance** allows physical mixing
+  while capping certified output claims to verified certified inputs.
+- ✅ **EU CBAM** (definitive regime from **1 January 2026**) prices **actual embedded
+  emissions** of covered imports (cement, iron and steel, aluminium, fertilisers, hydrogen,
+  electricity); voluntary carbon offsets or unbundled Scope 3 certificates cannot be
+  surrendered to eliminate CBAM liability.
 
 ## 7. UPSC traps
 
@@ -198,17 +218,42 @@ legally distinct.
 - ❌ CBAM is an EU carbon tax on all imports. -> It is a border adjustment that **gradually
   replaces free allocation** for carbon-leakage-exposed sectors within the EU ETS from 2026,
   applying to specified goods rather than to imports generally.
+- ❌ Buying carbon offsets or Scope 3 certificates eliminates a firm's Scope 1/2 emissions or
+  EU CBAM liability. -> Offsets and unbundled Scope 3 EACs do not count as operational Scope
+  1/2 abatement, and EU CBAM assesses **actual embedded emissions** (with credit only for
+  eligible carbon prices paid in the country of origin), not voluntary offset purchases.
+- ❌ Carbon insetting and carbon offsetting are identical. -> **Insetting** occurs *within* a
+  company's own value chain (Scope 3 intervention), whereas **offsetting** compensates
+  emissions via projects *outside* the value chain; both still fail if double-counted across
+  supplier, buyer and national registries.
+- ❌ Scope 3 certificates, RECs, CCTS CCCs and EPR certificates are interchangeable. ->
+  **RECs** cover renewable-electricity attributes (Scope 2), **CCCs** cover statutory
+  intensity compliance/offsets under India's CCTS, **EPR certificates** evidence waste
+  recycling/recovery, and **Scope 3 EACs** track value-chain fuel/material intensity cuts.
 
 ## 8. 📰 Current anchor
 
-- 📰 **CCTS status (Economic Survey 2025-26, Ch. 10):** adopted June 2023; compliance
+- 📰 **CCTS status (2025–2026 compliance rollout):** adopted June 2023; compliance
   mechanism being operationalised on PAT institutional experience; **GEI targets notified
-  in 2025 for Aluminium, Cement, Chlor-Alkali and Pulp
-  and Paper**; offset mechanism approved for **10 sectors** including **CCUS**. GEI target
-  setting proceeds by estimating each obligated entity's baseline GEI, comparing entities
-  within the same sub-sectoral group, and assigning the **least demanding target to the most
-  efficient unit and the most demanding to the least efficient** (Bureau of Energy
-  Efficiency methodology).
+  for Aluminium, Cement, Chlor-Alkali and Pulp and Paper**, followed in **January 2026** by
+  **petroleum refining, petrochemicals and textiles** (bringing ~**490 obligated entities**
+  across seven sectors into the FY2026–27 compliance cycle using an FY2023–24 baseline,
+  with **255 iron-and-steel plants** draft-notified in June 2026); offset mechanism approved
+  for **10 sectors** including **CCUS**. GEI target setting proceeds by estimating each
+  obligated entity's baseline GEI, comparing entities within the same sub-sectoral group,
+  and assigning the **least demanding target to the most efficient unit and the most
+  demanding to the least efficient** (Bureau of Energy Efficiency methodology).
+- 📰 **International carbon-market coordination (OCCCM debate, 2026):** Brazil, the EU and
+  China co-chair the **Open Coalition on Compliance Carbon Markets (OCCCM)** to align
+  compliance-market MRV, accounting and interoperability; Indian policy debate weighs
+  export/CBAM-interoperability benefits against protecting domestic MSMEs and policy space
+  before joining.
+- 📰 **Corporate value-chain accounting (2026–2027):** the **GHG Protocol Land Sector and
+  Removals (LSR) Standard v1.1** (published mid-2026, effective **1 January 2027**) tightens
+  rules for agricultural/land-based Scope 3 interventions and removals, while GHG Protocol
+  and **SBTi** continue active rule-making on whether/when **book-and-claim Scope 3 EACs**
+  (e.g., Sustainable Aviation Fuel certificates) may count toward corporate targets without
+  diluting direct abatement.
 - 📰 **Trading-rule status:** CERC notified its Terms and Conditions for Purchase and Sale
   of Carbon Credit Certificates Regulations on 27 February 2026, with Gazette publication
   on 4 May 2026. This adds the exchange-trading rule layer; verify actual issuance, trade,

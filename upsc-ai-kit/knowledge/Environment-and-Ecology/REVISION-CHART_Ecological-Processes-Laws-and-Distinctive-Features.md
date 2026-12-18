@@ -498,6 +498,9 @@ A biodiversity hotspot is a scientific global prioritisation category based on h
 | Permanence | Stored carbon remains out of atmosphere for required duration |
 | Leakage | Emissions shift outside project/system boundary |
 | Double counting | Same reduction claimed more than once |
+| Scope 1 / 2 / 3 | Direct owned / purchased energy / upstream-downstream value-chain emissions |
+| Carbon insetting | Verified reduction/removal funded inside a firm's own value chain |
+| Chain of custody (CoC) | Identity preservation -> segregation -> mass balance -> book-and-claim (Scope 3 EACs) |
 
 ### CCUS chain
 
@@ -698,6 +701,8 @@ For every species, memorise:
 | Mitigation vs adaptation | Address causes vs reduce harm |
 | Weather vs climate | Short-term condition vs long-term statistics |
 | Carbon credit vs allowance | Certified reduction/removal unit vs permission under cap system |
+| Carbon offsetting vs insetting | Outside-value-chain compensation vs inside-value-chain reduction/removal |
+| Mass balance vs book-and-claim | Mixed physical flow with input-output cap vs certificate decoupled from physical delivery |
 | Hazard vs disaster | Potential event vs serious disruption after exposure/vulnerability |
 
 ---
@@ -718,6 +723,7 @@ For every species, memorise:
 | “Every extreme event is caused by climate change.” | Use attribution evidence and vulnerability analysis. |
 | “Paris imposes identical targets.” | NDCs are nationally determined within common framework. |
 | “Carbon offset equals emission elimination.” | Test additionality, leakage, permanence and double counting. |
+| “Scope 3 certificate equals CBAM or Scope 1/2 abatement.” | Book-and-claim EACs do not replace direct abatement or CBAM embedded-emissions MRV. |
 | “Renewable capacity equals renewable generation.” | Capacity, generation and grid integration differ. |
 | “Designation/count equals conservation success.” | Measure ecological character, populations, connectivity and enforcement. |
 

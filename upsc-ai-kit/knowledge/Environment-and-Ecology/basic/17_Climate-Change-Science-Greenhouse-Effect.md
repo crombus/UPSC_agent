@@ -79,6 +79,11 @@ state precisely.
   India-specific climate and weather data feeding into national climate assessments.
 - ✅ **MoEFCC:** India's nodal ministry for climate-policy coordination domestically and
   internationally (cross-refer Topics 19-20).
+- ✅ **Greenhouse Gas Protocol (WRI / WBCSD):** the widely used international corporate and
+  value-chain GHG accounting standard/tool (not a UN treaty or financial-incentive scheme),
+  structuring organisational inventories into **Scope 1** (direct), **Scope 2** (purchased
+  energy) and **Scope 3** (upstream/downstream value-chain) emissions (cross-refer Topic 21
+  for Scope 3 certificates and chain-of-custody accounting).
 - ⚠️ National greenhouse-gas inventory reporting (part of India's UNFCCC obligations)
   quantifies India's specific emissions profile by sector and gas.
 
@@ -158,6 +163,9 @@ relative sea-level rise + waves/surge + reef/sediment change
   and the Indo-Gangetic Plain.
 - ✅ GWP values are horizon-specific: quote **GWP-20** or **GWP-100** explicitly, never a bare
   "GWP".
+- ✅ The **Greenhouse Gas (GHG) Protocol** (developed by WRI and WBCSD) is an international
+  accounting framework for quantifying and managing organisational and value-chain emissions
+  (**Scope 1, Scope 2 and Scope 3**), not an intergovernmental treaty or UN funding scheme.
 - ✅ Small-island climate risk operates through flooding, erosion, freshwater-lens
   salinisation, reef/sediment decline and adaptation limits—not inundation alone.
 - ✅ Maldives, Kiribati, Tuvalu and Marshall Islands are usable named examples, but their

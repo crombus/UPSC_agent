@@ -215,9 +215,14 @@ precise, non-overlapping identification of each convention's specific scope.
   added carbosulfan and the specified fenthion formulation to Annex III; Stockholm COP12
   adopted new Annex A amendments. Each decision follows its own treaty entry and Party-status
   rule; a common meeting week does not create a common legal effect.
-- 📰 **Montreal status at 5 October 2026:** MOP37 met in Nairobi in November 2025; ExMOP6
-  resolved the outstanding 2026 Implementation Committee membership in July 2026; MOP38 was
-  scheduled for **2-6 November 2026** and had not yet occurred.
+- 📰 **Montreal Protocol MOP38 (Kigali, Rwanda, 2–7 November 2026 — 10th anniversary of the
+  Kigali Amendment):** agreed a **US$695 million Multilateral Fund replenishment for
+  2027–2029** ($360M new contributions + $335M carryover) to support Article 5 HCFC
+  phase-out and HFC phase-down; addressed persistent **HFC-23** reporting-versus-observation
+  discrepancies via voluntary observational data sharing and SAP investigation; and approved
+  **steam plasma arc** as an accepted ODS/HFC destruction technology. (Earlier: MOP37 met in
+  Nairobi in Nov 2025; ExMOP6 resolved 2026 Implementation Committee membership in July
+  2026.)
 
 ⚠️ **Interpretation caution:** cite the specific COP/MOP decision, depositary communication
 and Party-status rule. Proposed, recommended, adopted, entered into force and implemented are
@@ -368,7 +373,8 @@ different statuses.
     (India's domestic translation of the KMGBF's 23 global targets).
   - ✅ **Named outcome indicators from NR-7 (concrete "suitable examples" for the answer):**
     forest and tree cover at **25.17%** of geographical area; Ramsar (wetland) sites up from
-    26 to **98**; **58** Tiger Reserves; **33** Elephant Reserves; **106** National Parks;
+    26 to **98** *(NR-7 reporting snapshot; India later reached 100 sites on 5 June 2026 — see
+    Topics 07/28)*; **58** Tiger Reserves; **33** Elephant Reserves; **106** National Parks;
     **574** Wildlife Sanctuaries; tiger population **3,682**; elephant population **22,446**;
     rhino population **4,014**; Asiatic lion population **891**; river dolphin population
     **6,327**; **22** agrobiodiversity hotspots identified.

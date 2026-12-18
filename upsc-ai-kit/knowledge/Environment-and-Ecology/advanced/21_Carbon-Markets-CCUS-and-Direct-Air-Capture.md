@@ -121,6 +121,26 @@ atmospheric uptake
   standards for over-crediting) is an evolving, actively scrutinised area — avoid presenting
   any specific credit-quality claim without noting this general MRV-integrity caveat.
 
+## 5A. Corporate Value-Chain (Scope 3) Accounting, Scope 3 Certificates and Chain-of-Custody Models
+
+⚠️ While compliance markets like India's CCTS regulate facility-level intensity (Scope 1), corporate net-zero pledges and border rules increasingly centre on **Scope 3 (upstream and downstream value-chain) emissions**, where **70–90%+** of many firms' footprints sit and physical supply-chain traceability is hard.
+
+### 1. The Four Chain-of-Custody (CoC) Models
+
+| Chain-of-custody model | Physical link to certified batch | Accounting & infrastructure logic | Typical climate / sustainability use |
+|---|---|---|---|
+| ✅ **Identity Preservation** | Strict single-origin physical separation end-to-end | Exact batch traced from origin to final buyer; highest physical certainty, highest cost | Single-estate deforestation-free commodities, dedicated green-fuel batches |
+| ✅ **Segregation** | Physically separated from non-certified inputs, though multiple certified batches may mix | Guarantees buyer receives physically certified material, not conventional | Certified sustainable palm/soy/timber, segregated green hydrogen pipelines |
+| ✅ **Mass Balance** | Certified and conventional inputs mix physically in shared tanks, grids or furnaces | Strict input–output reconciliation caps certified output claims to verified certified input volume (minus process losses) | **Green steel / chemicals**, blended bio-naphtha plastics, **EPR plastic/e-waste** throughput verification |
+| ✅ **Book-and-Claim** | **Complete decoupling** of physical product from its verified **Environmental Attribute Certificate (EAC)** | Producer logs verified intensity reduction in a central serialised registry ("book"); distant buyer purchases & retires the certificate ("claim") | **Scope 2 RECs**; **Scope 3 SAF certificates (SAFc)** in aviation, green shipping, biomethane |
+
+### 2. Real-World Cases and Integrity Controversies
+
+1. **Aviation & Freight (Sustainable Aviation Fuel Certificates — SAFc):** Physical SAF is produced at only a few refineries and blended into airport hydrant systems, making physical delivery to every corporate flyer impossible. Book-and-claim registries allow a corporate buyer or airline to fund SAF production elsewhere and claim the Scope 3 reduction—**provided** strict serialisation prevents the fuel producer, the airline (Scope 1) and the corporate passenger/shipper (Scope 3) from double-claiming the same tonne (a problem solved by split Scope 1/Scope 3 certificate architecture and registry retirement).
+2. **Hard-to-Abate Industry (Green Steel / Hydrogen vs. EU CBAM):** Steelmakers running blended electric-arc/blast-furnace plants often use **mass-balance** accounting to sell "green steel" certificates. However, **EU CBAM** (definitive regime from 1 January 2026) prices **installation-specific actual embedded emissions**—meaning unbundled voluntary offsets or pure book-and-claim Scope 3 certificates cannot substitute for verifiable plant-level MRV or an eligible domestic carbon price.
+3. **Agri-Food & Forestry Value Chains ("Insetting" vs. Offsetting):** Companies finance low-emission rice/fertiliser, agroforestry or regenerative practices inside their supplier base (**insetting**) rather than buying outside offsets. The **GHG Protocol Land Sector and Removals (LSR) Standard v1.1** (published mid-2026, effective **1 January 2027**) tightens traceability, reversal monitoring and boundary rules so firms cannot claim unverified supply-chain removals or double-count reductions already claimed on voluntary offset registries or national NDC ledgers.
+4. **SBTi & GHG Protocol Governance Debate (Mitigation Hierarchy):** Both **SBTi** and the **GHG Protocol Scope 3 Standard** review have sparked intense debate over whether **Scope 3 EACs** should count toward corporate net-zero targets. Supporters argue book-and-claim unlocks capital for expensive nascent technologies (SAF, green steel, green shipping); critics warn that loose certificate rules let firms claim paper reductions without changing high-emitting business models, violating the **mitigation hierarchy** (direct abatement first, certificates/removals only for genuinely hard-to-abate residuals).
+
 ## 6. Recurring UPSC analytical tensions
 
 | Tension | Balanced framing |
@@ -143,6 +163,14 @@ atmospheric uptake
   BECCS, DACCS, enhanced weathering/mineralisation and proposed ocean-based approaches.
 - ✅ Every CDR method needs lifecycle accounting, a named storage reservoir and duration,
   method-appropriate MRV, reversal or leakage controls and exclusive accounting.
+- ✅ The four **chain-of-custody** models form a physical-to-administrative spectrum:
+  **identity preservation** and **segregation** require physical separation, **mass balance**
+  reconciles mixed physical flows via input–output caps, and **book-and-claim** decouples
+  **Scope 3 Environmental Attribute Certificates (EACs)** from physical delivery via a
+  serialised registry.
+- ✅ **Carbon insetting** reduces/removes emissions *inside* a firm's own value chain; **carbon
+  offsetting** compensates emissions *outside* it. Both require strict registry retirement
+  to prevent double claiming between supplier, buyer and host country.
 
 ## 8. Advanced Prelims traps
 
@@ -163,13 +191,22 @@ atmospheric uptake
 - ❌ CCUS applied via enhanced oil recovery delivers an unambiguous net climate benefit. ->
   If the recovered oil is subsequently combusted, the net climate benefit is contested and
   requires careful lifecycle accounting.
+- ❌ Book-and-claim Scope 3 certificates guarantee that the buyer physically received a
+  low-carbon fuel or material. -> Book-and-claim deliberately **decouples** the environmental
+  attribute from physical delivery; physical receipt requires identity preservation or
+  segregation (or verified input–output reconciliation under mass balance).
+- ❌ A company can use voluntary carbon offsets or Scope 3 EACs to eliminate EU CBAM border
+  charges. -> CBAM evaluates actual embedded emissions at the producing installation and
+  recognises only eligible mandatory carbon prices paid in the origin jurisdiction.
 
 ## 9. 📰 Current anchor — analytical use
 
 | Verified current anchor | Topic-specific analytical use |
 |---|---|
 | 📰 Indian Carbon Market under the Energy Conservation (Amendment) Act, 2022, being operationalised in phases (verify latest sectoral coverage/compliance-obligation notification before citing specifics). | Use as the current institutional baseline while pairing with the MRV-integrity and two-track-design analytical points for a complete answer. |
-| 📰 **CCTS design detail (Economic Survey 2025-26, Ch. 10):** adopted June 2023; **intensity-based baseline-and-credit** compliance leg built on PAT; **GEI targets notified in 2025 for Aluminium, Cement, Chlor-Alkali and Pulp and Paper**; **offset mechanism approved for 10 sectors** including CCUS; CCCs denominated in tCO₂e and traded on power exchanges; target setting assigns the **least demanding target to the most efficient unit** in a sub-sectoral group. | Three distinct analytical points. **(1) Intensity, not absolute:** an intensity-based system permits absolute emissions to rise with output — appropriate for a growing economy, and defensible on CBDR-RC grounds, but it means the CCTS is *not* a net-zero instrument on its own. **(2) Baseline generosity is the whole ballgame:** benchmarking the most efficient unit to the softest target protects competitiveness but caps the price signal. **(3) Offsets are the leak:** the Survey explicitly cites EU Phase-1 offset oversupply diluting prices, and notes the EU **discontinued offsets in Phase 4** — India has just opened a 10-sector offset window. |
+| 📰 **CCTS design detail (2025–2026 rollout):** adopted June 2023; **intensity-based baseline-and-credit** compliance leg built on PAT; GEI targets notified for **Aluminium, Cement, Chlor-Alkali and Pulp and Paper** (2025) plus **petroleum refining, petrochemicals and textiles** (Jan 2026 — ~490 obligated entities across 7 sectors, FY2023–24 baseline, FY2026–27 compliance; 255 iron-and-steel plants draft-notified June 2026); **CERC CCC Trading Regulations, 2026** (notified Feb 2026, Gazette May 2026) govern exchange trading; **offset mechanism approved for 10 sectors** including CCUS. | Four distinct analytical points. **(1) Intensity, not absolute:** permits absolute emissions to rise with output — defensible on CBDR-RC grounds, but not a net-zero instrument on its own. **(2) Baseline generosity:** benchmarking the most efficient unit to the softest target caps the price signal. **(3) Offsets leak risk:** Economic Survey 2025-26 cites EU Phase-1 offset oversupply and notes the EU **discontinued offsets in Phase 4** while India opened a 10-sector offset window. **(4) Rules ≠ liquidity:** CERC's 2026 trading regulations build the exchange layer, but actual issuance, surrender and liquidity remain the test. |
+| 📰 **Open Coalition on Compliance Carbon Markets (OCCCM, 2026)** — chaired by Brazil and co-chaired by the EU and China to align compliance MRV/interoperability; India's participation debated. | Trade-off between **interoperability/CBAM preparation** (recognition of domestic carbon costs) and **strategic autonomy** (avoiding externally driven stringency for MSMEs). |
+| 📰 **GHG Protocol LSR Standard v1.1 (mid-2026, effective 1 Jan 2027) & SBTi Scope 3 EAC debate** | Corporate climate accounting is fighting the same battle as Article 6: whether market-based **book-and-claim / mass-balance** certificates accelerate nascent decarbonisation (SAF, green steel) or enable Scope 3 greenwashing through double claiming. |
 | 📰 **CBAM replaces EU free allocation from 2026; EU ETS2 by 2027** (Economic Survey 2025-26, Box X.5). | The trade-linkage argument: CBAM converts an EU domestic instrument into an **export constraint** on Indian steel, aluminium and cement. A domestic carbon price that is recognised and creditable against CBAM liability is therefore an **industrial-competitiveness** measure as much as a climate one — the strongest available case for why India built the CCTS when it did. |
 | 📰 **2027 IPCC Methodology Report on CDR Technologies, CCUS** — scientific content agreed at IPCC-63 (Lima, October 2025); ipcc.ch, verified 2 August 2026. | Removals are moving from *technology* debate to *accounting* debate. Whoever writes the inventory rules determines whether a captured tonne counts, for how long, and against whose ledger — the decisive question for CCUS's role in any net-zero claim. |
 

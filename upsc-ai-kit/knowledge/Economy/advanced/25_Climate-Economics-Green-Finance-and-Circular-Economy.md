@@ -58,6 +58,12 @@ protecting vulnerable workers, regions and consumers during the transition.
   uncertain future impacts.
 - ⚠️ Green taxonomies reduce information asymmetry while rigid labels may exclude credible
   transition pathways.
+- ⚠️ Corporate **Scope 1–3** boundaries and **chain-of-custody models** (identity
+  preservation, segregation, mass balance, book-and-claim Scope 3 certificates) determine
+  whether value-chain ESG disclosures under SEBI BRSR Core reflect physical abatement or
+  unbundled credit claims; double counting (issuance, use, claiming, financing) and
+  boundary shifting remain primary greenwashing channels (cross-refer
+  `Environment-and-Ecology/advanced/21`).
 - ⚠️ Climate stress testing explores scenario exposure rather than predicting one exact
   outcome.
 - ⚠️ Border carbon measures connect domestic climate ambition with trade competitiveness and

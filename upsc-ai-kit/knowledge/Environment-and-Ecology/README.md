@@ -51,7 +51,7 @@
 > **Pre-exam revision:** [`REVISION-CHART_Ecological-Processes-Laws-and-Distinctive-Features.md`](REVISION-CHART_Ecological-Processes-Laws-and-Distinctive-Features.md)
 > compresses all 28 Core/Advanced pairs into one ecological-process map, convention
 > comparison, legal-status sheet, species-identification framework and Prelims trap list.
-> **Last source-grounded reevaluation:** 14 August 2026. Dynamic claims are dated snapshots; the high-risk current anchors below were rechecked against local primary material and, where needed, live primary-source status during this audit.
+> **Last source-grounded reevaluation:** 19 December 2026 (prior folder-wide core audit: 14 August 2026; COP31, MOP38, CCTS compliance/OCCCM, Scope 3/chain-of-custody and `advanced/` sync updated 19 December 2026). Dynamic claims are dated snapshots; the high-risk current anchors below were rechecked against local primary material and, where needed, live primary-source status during this audit.
 
 ---
 
@@ -144,10 +144,14 @@
   (Topics 01, 03, 11, 12, 28).
 - 📰 COP29 (Baku, 2024) set the New Collective Quantified Goal (NCQG) on climate finance
   (≥USD 300 billion/year by 2035; ~USD 1.3 trillion/year aspirational total mobilisation);
-  COP30 (Belém, 2025) advanced this Baku-to-Belém Roadmap. The **first Global Stocktake
-  concluded at COP28 (Dubai, 2023)** with the "UAE Consensus" call to transition away from
-  fossil fuels in energy systems and to triple renewable capacity and double the
-  energy-efficiency improvement rate by 2030 (Topics 19, 20, 28).
+  COP30 (Belém, 2025) advanced this Baku-to-Belém Roadmap; **COP31 (Antalya, Türkiye,
+  9–22 November 2026)** ended without consensus on an overarching cover decision due to a
+  fossil-fuel standoff (unresolved items deferred to **COP32 in Addis Ababa, November
+  2027**), though Parties adopted technical decisions including the Just Transition work
+  programme and ETF/BTR reviews. The **first Global Stocktake concluded at COP28 (Dubai,
+  2023)** with the "UAE Consensus" call to transition away from fossil fuels in energy
+  systems and to triple renewable capacity and double the energy-efficiency improvement rate
+  by 2030 (Topics 19, 20, 28).
 - 📰 **Economic Survey 2025-26, Chapter 10 (Environment and Climate Change)** is the primary
   Government of India source used across this folder for 2025-26 figures. Its key anchors:
   **non-fossil sources at 51.93% of installed power capacity at end-December 2025** (the
@@ -180,10 +184,19 @@
   "Restoring Land. Restoring Hope", with 197 Parties; UNCCD states that **up to 40% of the
   world's land** is already degraded; **2026 is the UN International Year of Rangelands and
   Pastoralists** (unccd.int, verified 2 August 2026) (Topic 23, Topic 28).
-- 📰 CMS COP14 (Samarkand, 2024) and CBD COP16 (Cali 2024/resumed Rome 2025) are the latest
-  completed COP anchors for Topics 10 and 22 respectively; CBD COP16 created the **Cali Fund**
-  for digital-sequence-information benefit-sharing and a **permanent subsidiary body on
-  Article 8(j)**.
+- 📰 CMS COP14 (Samarkand, 2024) / COP15 (2026 Appendix entry into force 27 June 2026),
+  CBD COP16 (Cali 2024/resumed Rome 2025) and **Montreal Protocol MOP38 (Kigali, 2–7
+  November 2026)** are current treaty anchors for Topics 10 and 22 respectively; CBD COP16
+  created the **Cali Fund** for digital-sequence-information benefit-sharing and a
+  **permanent subsidiary body on Article 8(j)**, while MOP38 agreed a **US$695 million MLF
+  replenishment (2027–2029)**, voluntary **HFC-23** observational data sharing, and steam
+  plasma arc destruction approval.
+- 📰 **Carbon accounting & value-chain updates (Topics 17, 21 & Economy Topic 25):** CCTS
+  compliance phase (~490 entities across 7 sectors for FY2026–27; CERC 2026 CCC trading
+  regulations; OCCCM linkage debate), **GHG Protocol Scope 1–3 & LSR Standard v1.1**
+  (effective 1 Jan 2027), **carbon insetting vs. offsetting**, and the four **chain-of-custody**
+  models (**identity preservation, segregation, mass balance, book-and-claim / Scope 3
+  certificates**).
 - 📰 The Environment Protection (End-of-Life Vehicles) Rules, 2025 and the
   Disaster Management (Amendment) Act, 2025 are routed to Topics 15 and 26.
 - 📰 **Forest law:** the Forest (Conservation) Act, 1980 was renamed the **Van (Sanrakshan
@@ -197,12 +210,13 @@
 - ⚠️ **Note on seismic zoning:** official BIS material currently and publicly supports a
   four-zone (Zone II-V) seismic classification for India; no official Zone VI has been
   verified, and this folder does not assert one.
-- ⚠️ **Deliberate omissions:** this folder does not assert a CITES CoP session number, host
-  or listing outcome for the most recent CoP; a Ramsar COP session number or global site
-  total; a UNFCCC COP after Belém (2025); India's post-2025 NDC submission status; a global
-  biodiversity-hotspot count; or India's exact Kigali HFC phase-down schedule. Each could not
-  be confirmed against a first-party source during this reevaluation and is flagged for
-  verification in the relevant topic file rather than estimated.
+- ⚠️ **Deliberate omissions:** this folder does not assert a Ramsar COP session number or
+  global site total; a UNFCCC COP outcome after Antalya COP31 (Nov 2026); a global
+  biodiversity-hotspot count; or India's exact step-by-step Kigali HFC phase-down schedule.
+  Each could not be confirmed against a first-party source during this reevaluation and is
+  flagged for verification in the relevant topic file rather than estimated. (CITES CoP20,
+  CMS COP15, India's April 2026 NDC for 2031–2035, UNFCCC COP31 and Montreal MOP38 are
+  now integrated in their respective topic owners.)
 
 ## Source references
 

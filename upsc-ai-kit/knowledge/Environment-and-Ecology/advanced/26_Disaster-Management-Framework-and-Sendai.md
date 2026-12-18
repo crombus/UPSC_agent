@@ -151,9 +151,11 @@ and [Sendai Framework](https://www.undrr.org/publication/sendai-framework-disast
 
 📰 Route current-law detail to
 `../../Disaster-Management/basic/02_Indian-Legal-and-Institutional-Architecture.md`
-and its Advanced companion instead of duplicating it here. The 2025
-amendment supplies the current institutional changes; the later Jan
-Vishwas Act 2026 separately amended DM Act ss. 51-53 from 15 May 2026.
+and its Advanced companion instead of duplicating it here. The **Disaster Management
+(Amendment) Act, 2025 (Act 10 of 2025, in force 9 April 2025)** supplies the current
+institutional changes (databases, national crisis/high-level bodies and urban
+authorities); the later **Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026)**
+separately amended DM Act ss. 51-53 from 15 May 2026.
 [Official MHA/NDMI law page](https://ndmindia.mha.gov.in/ndmi/laws-plans-and-policies).
 
 | Verified current anchor | Topic-specific analytical use |

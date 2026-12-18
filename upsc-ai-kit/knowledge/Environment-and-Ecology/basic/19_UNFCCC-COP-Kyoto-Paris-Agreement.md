@@ -183,9 +183,17 @@ further discipline points for this topic:
 - Distinguish the **USD 1.3 trillion** all-actor scaling call from the **USD 300 billion**
   collective goal with developed-country Parties taking the lead. Neither is an assessed
   country-by-country treaty contribution, and neither proves delivery.
-- ⚠️ As of 5 October 2026, COP31/CMP21/CMA8 remained scheduled for 9–20 November 2026 in
-  Antalya, Türkiye; no negotiated outcome yet existed. India submitted its NDC for
-  2031–2035 on 24 April 2026; Topic 20 owns the quantitative domestic-target treatment.
+- 📰 **COP31/CMP21/CMA8 (Antalya, Türkiye, 9–22 November 2026):** ended **without
+  consensus on an overarching political cover decision** (the proposed Antalya Pact) after a
+  standoff over fossil-fuel transition language, carrying unresolved political issues to
+  **COP32 in Addis Ababa, Ethiopia (November 2027)** under Rule 16. However, Parties
+  adopted technical decisions across mandated tracks—including operationalising the
+  **Just Transition** work programme, Enhanced Transparency Framework/BTR reviews,
+  technology-finance linkage and adaptation/second-GST process items—while parallel
+  real-economy Action Agenda coalitions advanced electrification and heat-resilience
+  initiatives.
+- 📰 **India's 2031–2035 NDC:** India submitted its NDC for 2031–2035 on 24 April 2026;
+  Topic 20 owns the quantitative domestic-target treatment.
 
 ## 9. PYQ application
 

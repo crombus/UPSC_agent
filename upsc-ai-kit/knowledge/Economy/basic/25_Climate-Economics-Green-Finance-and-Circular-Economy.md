@@ -130,13 +130,20 @@ protecting vulnerable workers, regions and consumers during the transition.
   disclosure expectations into mainstream regulation, not treating climate as a separate
   "ESG" silo. **Evidence:** RBI has issued guidance/discussion papers on climate-related
   financial risk for regulated entities, while SEBI mandates Business Responsibility and
-  Sustainability Reporting (BRSR) for the top listed companies by market capitalisation,
-  requiring standardised environmental, social and governance disclosures.
+  Sustainability Reporting (BRSR) for the top 1,000 listed companies by market
+  capitalisation. SEBI's **28 March 2025 circular** rationalised BRSR Core by allowing
+  **"assessment or assurance"**, framing value-chain ESG reporting around partners
+  accounting for **≥2%** of purchases/sales (capped at **75%** cumulative purchases and
+  sales), making third-party value-chain assessment/assurance voluntary, and introducing
+  voluntary Principle 6 disclosures for **Green Credits** generated/procured by the entity
+  and its top 10 value-chain partners.
   **Significance:** This grounds "RBI climate-risk/SEBI BRSR" institutional oversight named
   in the topic mechanism with concrete regulatory instruments (also tested in a 2025
-  Prelims question on BRSR). **Limitation:** Disclosure mandates apply progressively and
-  initially to larger listed companies; broader corporate and financial-sector climate-risk
-  disclosure coverage is still maturing.
+  Prelims question on BRSR) and connects corporate **Scope 1, 2 and 3** value-chain
+  accounting to Indian disclosure law. **Limitation:** Disclosure mandates apply
+  progressively to larger listed companies, and value-chain Scope 3 estimation relies
+  heavily on secondary/partner data; see `Environment-and-Ecology/basic/21` and
+  `advanced/21` for Scope 3 certificates and chain-of-custody models.
 - ✅ **Claim:** India has launched a dedicated mission to build both supply of and demand
   for a specific clean-fuel/feedstock pathway rather than relying on the power sector alone.
   **Evidence:** The National Green Hydrogen Mission (approved January 2023) aims to build
@@ -177,7 +184,13 @@ protecting vulnerable workers, regions and consumers during the transition.
   discom payment reliability.
 - ⚠️ Green-bond and BRSR-style disclosure frameworks reduce but do not eliminate
   greenwashing risk; credibility depends on independent verification, not self-reporting
-  alone.
+  alone. Common greenwashing and accounting failures include **boundary shifting** (hiding
+  outsourced **Scope 3** emissions), presenting purchased offsets or unbundled Scope 3
+  certificates as operational decarbonisation, and **double counting** (double issuance,
+  double use, double claiming or double financing claims).
+- ⚠️ Under **EU CBAM**, liability is governed by **actual embedded emissions** at the
+  exporting installation; voluntary offsets or unbundled book-and-claim Scope 3
+  certificates cannot be surrendered to offset CBAM charges.
 - ⚠️ Green-hydrogen and similar frontier decarbonisation pathways remain costlier than
   incumbent fossil-based options at present, so demand creation depends on continued policy
   support, blending mandates or carbon pricing to close the cost gap.

@@ -252,6 +252,9 @@
 | **Carbon stock vs carbon sink** | Quantity stored | Reservoir/process with net uptake over period | A large stock can become a net source |
 | **Carbon neutral vs net zero** | Emissions balanced, sometimes bounded to carbon/defined scope | Deep reduction plus balancing residual greenhouse gases under stated scope | Always inspect gases, boundary and timeframe |
 | **Carbon credit vs carbon offset** | Tradable unit representing verified reduction/removal under scheme | Use of a reduction/removal to compensate emissions | Credit becomes offset when used for compensation |
+| **Carbon offsetting vs carbon insetting** | Compensating emissions via projects *outside* a firm's value chain | Verified emission reductions/removals funded *inside* a firm's own supply chain | Insetting still requires registry controls to prevent double claiming |
+| **Mass balance vs book-and-claim** | Physical mixing of certified & conventional inputs capped by strict input-output accounting | Complete separation of physical product from its Environmental Attribute Certificate via a registry | Book-and-claim does not prove physical low-carbon delivery |
+| **Scope 1 vs Scope 2 vs Scope 3** | Direct emissions from owned/controlled sources | Indirect emissions from purchased electricity/heat/steam | All other indirect upstream and downstream value-chain emissions |
 | **Emission intensity vs absolute emissions** | Emissions per unit output/GDP | Total emissions | Intensity can fall while total emissions rise |
 | **Weather variability vs climate change** | Short-term fluctuations | Long-term shift in statistical climate | Single extreme is not by itself attribution |
 | **Ozone depletion vs global warming** | Stratospheric ozone loss, mainly ozone-depleting substances | Greenhouse-gas-driven energy imbalance | Montreal and climate regimes overlap but are distinct |
